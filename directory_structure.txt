@@ -1,0 +1,10 @@
+.
+./checkpoints
+./config
+./data
+./data/clean
+./data/raw
+./data/test
+./documentation
+./models
+./outputs
